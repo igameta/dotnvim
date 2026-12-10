@@ -1,0 +1,23 @@
+return {
+    {
+        "folke/which-key.nvim",
+        event = "VeryLazy",
+        config = function()
+            local wk = require("which-key")
+            wk.setup()
+            wk.add({
+                ["<leader>"] = {
+                    f = {
+                        name = "File",
+                        f = { "<cmd>Telescope find_files<cr>", "Find File" },
+                        r = { "<cmd>Telescope oldfiles<cr>", "Open Recent File" },
+                    },
+                    g = {
+                        name = "Git",
+                        s = { "<cmd>Git status<cr>", "Git Status" },
+                        c = { "<cmd>Git commit<cr>", "Git Commit" },
+                    },
+                },
+            })
+    }
+}

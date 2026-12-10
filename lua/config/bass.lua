@@ -1,4 +1,3 @@
-
 local opt = vim.opt
 
 opt.number = true
@@ -23,3 +22,5 @@ opt.backup = false
 opt.writebackup = false
 opt.swapfile = false
 opt.undofile = false
+
+opt.clipboard = "unnamedplus"
